@@ -1,0 +1,6 @@
+{
+  "name": "Items Management – POS",
+  "description": "Items Management page for a Supermarket POS system with add, edit, delete, search, image upload, and persistent storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
